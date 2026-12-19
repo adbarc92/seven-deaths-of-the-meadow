@@ -1,5 +1,6 @@
 {
   "name": "seven-deaths-of-the-meadow",
+  "license": "LicenseRef-MITNC-1.0",
   "version": "1.0.0",
   "scripts": {
     "build": "node build.mjs",
